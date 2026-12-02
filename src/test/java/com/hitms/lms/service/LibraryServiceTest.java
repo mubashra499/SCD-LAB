@@ -34,7 +34,7 @@ class LibraryServiceTest {
         service.addBook(new Book("Refactoring", "B002", "Martin Fowler", 1));
 
         // Intentionally incorrect expected value for Lab 10
-        assertEquals(5, service.getItemCount());
+        assertEquals(2, service.getItemCount());
     }
 
     @Test
