@@ -1,20 +1,37 @@
-# Lab 10 - Continuous Integration and Deployment (CI/CD)
 
-Maven project `lab10_ci_cd`: the tested LMS from Lab 09 plus a GitHub Actions workflow.
+# Software Construction and Development Labs
 
-| Task | Where |
-|---|---|
-| Task 1 - pipeline (`on: push`, JDK 17, `mvn -B test`) | `.github/workflows/ci.yml`, explained in `docs/Task_Walkthrough.md` |
-| Task 2 - break a test, read the logs, fix | `docs/Task_Walkthrough.md` |
-| Post-lab Q1-Q3 | `docs/POST_LAB_ANSWERS.md` |
+This repository contains practical lab work for the Library Management System (LMS).
 
-## Run locally (same command as CI)
+## Lab 10 - Continuous Integration and Deployment (CI/CD)
 
-```
+Maven project `lab10_ci_cd`, using GitHub Actions for automated testing.
+
+### Tasks
+- Task 1: CI pipeline using GitHub Actions, JDK 17 and Maven.
+- Task 2: Break a test, inspect CI logs and fix the failure.
+- Post-lab answers: `docs/POST_LAB_ANSWERS.md`
+
+### Run tests locally
+
+```bash
 mvn -B test
 ```
 
-## What you must do yourself
+### Workflow
+`.github/workflows/ci.yml`
 
-Push this project to a GitHub repository (as its root), then follow Task 1 and Task 2. The green/red runs, the
-screenshots and the repository link can only come from your account, so they are **not** included.
+## Lab 05 - Version Control in Team Environment
+
+Git practice scripts are available in the `scripts/` directory.
+
+- Repository setup
+- Branching and merging
+- Commit history
+- Remote repository
+
+See the `scripts/` directory for practical exercises.
+
+## Important
+
+GitHub Actions runs the Lab 10 Maven tests automatically when code is pushed to the `main` branch.
