@@ -1,10 +1,12 @@
+
 # Lab 10 - Continuous Integration for the LMS project.
-# Runs on every push to main: check out the code, install JDK 17, run the tests with Maven.
+# Runs on every push to main or when manually triggered.
 name: Java CI
 
 on:
   push:
     branches: [ main ]
+  workflow_dispatch:
 
 jobs:
   build-and-test:
