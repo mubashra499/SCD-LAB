@@ -1,3 +1,4 @@
+
 package com.hitms.lms.service;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
@@ -21,7 +22,6 @@ class LibraryServiceTest {
 
     @BeforeEach
     void setUp() {
-        // A fresh service before every test keeps the tests independent.
         service = new LibraryService();
         service.addBook(new Book("Clean Code", "B001", "Robert C. Martin", 3));
     }
@@ -32,7 +32,9 @@ class LibraryServiceTest {
     void addBookIncreasesCatalogueSize() {
         assertEquals(1, service.getItemCount());
         service.addBook(new Book("Refactoring", "B002", "Martin Fowler", 1));
-        assertEquals(2, service.getItemCount());
+
+        // Intentionally incorrect expected value for Lab 10
+        assertEquals(5, service.getItemCount());
     }
 
     @Test
