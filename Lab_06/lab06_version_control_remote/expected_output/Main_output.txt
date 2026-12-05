@@ -1,0 +1,6 @@
+Issued, copies left: 1
+Issued, copies left: 0
+Could not issue: No copies of 'Clean Code' are available
+Returned Clean Code, copies now: 1
+Lookup M001: M001 - Ayesha Khan
+Lookup M999 found? false

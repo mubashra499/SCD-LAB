@@ -1,0 +1,2 @@
+0 days overdue -> fine 0.0
+5 days overdue -> fine 0.0

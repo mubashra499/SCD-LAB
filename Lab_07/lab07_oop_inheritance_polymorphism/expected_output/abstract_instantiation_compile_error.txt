@@ -1,0 +1,4 @@
+src/main/java/com/hitms/lms/AbstractInstantiationDemo.java:7: error: LibraryItem is abstract; cannot be instantiated
+        LibraryItem item = new LibraryItem("x", "1");   // compile-time error
+                           ^
+1 error

@@ -1,0 +1,13 @@
+# EXAMPLE ONLY - produced by running scripts/lab05_git_walkthrough.sh in a sandbox copy.
+# Your hashes and messages will differ. Replace with your own 'git log --oneline' output.
+d1c8322 docs: add project notes
+5659c07 Merge branch 'feature/add-member-lookup' into main
+86434f9 chore: initial commit of LMS project (Labs 1-4)
+ad1928a feat: add findMemberById to LibraryService
+
+* d1c8322 docs: add project notes
+*   5659c07 Merge branch 'feature/add-member-lookup' into main
+|\  
+| * ad1928a feat: add findMemberById to LibraryService
+|/  
+* 86434f9 chore: initial commit of LMS project (Labs 1-4)
