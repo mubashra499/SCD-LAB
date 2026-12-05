@@ -1,0 +1,18 @@
+=== Task 1: Singleton ===
+Same object? true
+Instances created: 1
+
+=== Task 2: Factory ===
+Book created: Clean Code
+DVD created: Inception
+Magazine created: Wired
+Factory refused: Unknown item type: vinyl
+
+=== Task 3: Observer, wired together with Singleton and Factory ===
+Items in the shared database: 3
+Due date of the DVD loan: 2026-11-08
+Checking on 2026-11-05: 0 observers notified
+Checking on 2026-12-01:
+[Email] Member M001: 'Inception' is 23 days overdue.
+[Librarian dashboard] D001 overdue by 23 days.
+2 observers notified

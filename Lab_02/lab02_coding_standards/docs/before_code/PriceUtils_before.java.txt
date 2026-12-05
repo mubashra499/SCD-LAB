@@ -1,0 +1,12 @@
+// TASKS 2 and 3 - STARTING POINT: undocumented class that breaks several style rules.
+// (Shown as .txt so that it does not break the Maven build.)
+public class PriceUtils {
+	public static final double taxrate = 0.17;      // constant name should be UPPER_SNAKE_CASE; tab indentation
+    public static double Apply_Discount(double Price,double discountPercent) {   // bad method/parameter names; no space after comma
+        if(discountPercent<0||discountPercent>100) {   // missing spaces
+            throw new IllegalArgumentException("bad");
+        }
+        return Price - Price*discountPercent/100;
+    }
+    public static double addTax(double price, double rate) { return price + price * rate; }   
+}

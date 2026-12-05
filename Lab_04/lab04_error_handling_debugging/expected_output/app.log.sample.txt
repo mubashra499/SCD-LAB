@@ -1,0 +1,4 @@
+2026-12-01 09:04:43 INFO com.hitms.lms.demo.ProgressTask - Starting process...
+2026-12-01 09:04:43 INFO com.hitms.lms.demo.ProgressTask - Step completed
+2026-12-01 09:04:43 WARNING com.hitms.lms.demo.ProgressTask - Nothing left to do, finishing early
+2026-12-01 09:04:43 INFO com.hitms.lms.demo.ProgressTask - Process finished

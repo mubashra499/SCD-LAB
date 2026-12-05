@@ -1,0 +1,6 @@
+0 days overdue -> fine 0.0
+5 days overdue -> fine 0.0
+6 days overdue -> fine 0.5
+10 days overdue -> fine 2.5
+45 days overdue -> fine 20.0
+100 days overdue -> fine 20.0

@@ -1,0 +1,11 @@
+=== Task 1: Naming convention refactor ===
+Late fee for 4 days at Rs. 25.00/day = Rs. 100.00
+
+=== Tasks 2 and 3: documented, Checkstyle-clean PriceUtils ===
+After 10% discount: Rs. 900.00
+After adding tax:   Rs. 1053.00
+
+=== LMS: Book and Member classes ===
+Clean Code by Robert C. Martin (2 available)
+M001 - Ayesha Khan
+After issuing one copy: Clean Code by Robert C. Martin (1 available)

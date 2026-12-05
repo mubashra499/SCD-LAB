@@ -1,0 +1,17 @@
+=== Task 1: Method decomposition ===
+Number of scores: 4
+Average score: 85.0
+
+=== Task 2: LibraryUtils called from Main ===
+formatTitle: The Great Gatsby
+daysBetween: 30
+
+=== Task 3: Coupling - Version A vs Version B ===
+Version A added 'Clean Code'. Count is now 1
+Version B original: [Clean Code]
+Version B updated:  [Clean Code, Refactoring]
+
+=== LMS packages working together (model + service + util) ===
+Books in catalogue: 1
+Members registered: 1
+The Pragmatic Programmer by Hunt & Thomas (3 available)

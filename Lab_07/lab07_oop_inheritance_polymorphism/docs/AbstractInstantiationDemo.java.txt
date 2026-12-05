@@ -1,0 +1,12 @@
+// Task 2, last bullet: copy this file to AbstractInstantiationDemo.java (inside src/main/java/com/hitms/lms)
+// and try to compile it. It must FAIL, because LibraryItem is abstract.
+package com.hitms.lms;
+
+import com.hitms.lms.model.LibraryItem;
+
+public class AbstractInstantiationDemo {
+    public static void main(String[] args) {
+        LibraryItem item = new LibraryItem("x", "1");   // compile-time error
+        System.out.println(item);
+    }
+}

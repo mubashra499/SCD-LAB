@@ -1,0 +1,13 @@
+// TASK 1 - STARTING POINT ("short class with poor names")
+// The manual's code block did not come through in the PDF, so this is a typical example of the problem.
+// Rename the class, method and variables so that the names say what the code does.
+class lib_fine {
+    static double f(int d, double r) {
+        double x = d * r;
+        return x;
+    }
+
+    public static void main(String[] a) {
+        System.out.println(f(4, 25.0));
+    }
+}

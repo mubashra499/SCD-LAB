@@ -1,0 +1,15 @@
+=== Task 1: class hierarchy (abstract LibraryItem) ===
+Book [B001] Clean Code (3/3 available)
+DVD [D001] Inception (1/1 available)
+Magazine [M001] National Geographic (1/1 available)
+
+=== Task 2: polymorphism with List<LibraryItem> ===
+Book 'Clean Code' loan period: 21 days
+DVD 'Inception' loan period: 7 days
+Magazine 'National Geographic' loan period: 3 days
+Sum of loan periods: 31 days
+
+=== LibraryService treats every subtype the same way ===
+Issued DVD, copies left: 0
+Could not issue: No copies of 'Inception' are available
+Items in catalogue: 3

@@ -1,0 +1,21 @@
+=== Task 1: Basic exception handling ===
+10 / 2 = 5
+Division attempt finished.
+Oops! You cannot divide 10 by zero.
+Division attempt finished.
+'abc' is not a valid number of copies. Using 0.
+
+=== Task 2: Custom checked exception ===
+Issued 'Clean Code'. Copies left: 2
+Could not issue: No copies of 'Refactoring' are available
+
+=== Task 2 (LMS version): LibraryService.issueBook ===
+Copies left: 0
+Could not issue: No copies of 'Clean Code' are available
+
+=== Task 3: Debugging practice ===
+Buggy findMax({-5, -2, -9}) = 0
+Fixed findMax({-5, -2, -9}) = -2
+
+=== Task 4: Logging instead of println ===
+Progress messages were written to app.log

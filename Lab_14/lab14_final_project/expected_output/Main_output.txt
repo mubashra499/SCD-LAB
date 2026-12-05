@@ -1,0 +1,16 @@
+=== 1. Adding items ===
+Added: Book [B001] Clean Code (2/2 available)
+Added: DVD [D001] Inception (1/1 available)
+Added: Magazine [M001] Wired (1/1 available)
+Registered: S001 - Ayesha Khan
+
+=== 2. Issuing and returning ===
+Issue Clean Code -> left: 1
+Return Clean Code -> now: 2
+Issue Inception -> left: 0
+Issue Inception again...
+Refused: No copies of 'Inception' are available
+
+=== 3. Overdue notification ===
+Due date: 2026-11-08
+[Notice] Inception (member S001) is 23 days overdue. Fine: 9.0

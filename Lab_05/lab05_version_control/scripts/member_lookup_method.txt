@@ -1,0 +1,10 @@
+    /**
+     * Finds a registered member by id.
+     *
+     * @param memberId the member id to look for
+     * @return the member, or an empty result if the id is not registered
+     */
+    public Optional<Member> findMemberById(String memberId) {
+        return Optional.ofNullable(members.get(memberId));
+    }
+
